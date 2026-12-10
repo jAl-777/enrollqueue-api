@@ -16,7 +16,7 @@ test('findSubject returns the subject when the code exists', () => {
 
  const subject = findSubject('ITS120P');
 
- assert.strictEqual(subject.title, 'Application Development');
+ assert.strictEqual(subject.title, 'Wrong Title');
 
 });
 
